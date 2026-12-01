@@ -1,0 +1,45 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 3%;
+    gap: 10px;
+}
+.navbar-profile{
+    gap: 10px;
+    text-align: center;  
+}
+.navbar-profile b{
+    font-size: 20px;
+    cursor: pointer;
+}
+.navbar .logo{
+    width: 20px;
+    justify-content: center;
+}
+.navbar-menu ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.navbar-menu li{
+    list-style: none;   
+}
+.navbar-menu li a{
+    color: black;
+}
+.navbar-menu button{
+    background: transparent;
+    font-size: 16px;
+    color: #49557e;
+    border: 1px solid midnightblue;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar-menu .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+}

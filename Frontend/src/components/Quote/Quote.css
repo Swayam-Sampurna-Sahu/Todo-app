@@ -1,0 +1,26 @@
+.quote1{
+    color: goldenrod;
+    padding: 8px 3%;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.quote2{
+    color: goldenrod;
+    margin-left: 1150px;
+    font-size: 20px;   
+}
+.quote-text{
+    align-items: center;
+    font-size: 25px;
+    padding: 10px 3%;
+    margin-left: 50px;
+}
+.quote-text:hover{
+    color: midnightblue;
+    font-size: 29px;
+    cursor: pointer;
+}
+.quote p{
+    color: gray;
+    margin-left: 1050px;
+}

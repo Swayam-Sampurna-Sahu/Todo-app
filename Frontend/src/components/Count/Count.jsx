@@ -4,15 +4,8 @@ import './Count.css'
 const Count = () => {
     const [count, setCount] = useState(0)
     const [number, setNumber] = useState(0)
-    const [currentDate, setCurrentDate] = useState(new Date());
+    const [date, setDate] = useState("");
 
-
-    const year = currentDate.getFullYear();
-    const month = currentDate.getMonth();
-
-    const firstDay = new Date(year, month, 1).getDay();
-
-    const totalDays = new Date(year, month + 1, 0).getDate();
 
     return (
         <div className="count">
@@ -27,39 +20,15 @@ const Count = () => {
                 </div>
             </div>
             <div className="calendar">
+                <h2>My Calendar</h2>
 
-                <div className="calendar-header">
-                    <button>{"<"}</button>
-                    <h2>
-                        {currentDate.toLocaleString("default", {
-                            month: "long"
-                        })}
-                        {" "}
-                        {currentDate.getFullYear()}
-                    </h2>
+                <input
+                    type="date"
+                    value={date}
+                    onChange={(e) => setDate(e.target.value)}
+                />
 
-                    <button>{">"}</button>
-                </div>
-                <div className="calendar-weekdays">
-                    {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((day) => (
-                        <div key={day}>{day}</div>
-                    ))}
-                </div>
-
-                <div className="calendar-days">
-
-                    {Array.from({ length: firstDay }).map((_, index) => (
-                        <div key={"empty-" + index}></div>
-                    ))}
-
-                    {Array.from({ length: totalDays }).map((_, index) => (
-                        <div key={index}>
-                            {index + 1}
-                        </div>
-                    ))}
-
-                </div>
-
+                <p>Selected Date: {date}</p>
             </div>
         </div>
     )
